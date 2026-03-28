@@ -1,0 +1,12 @@
+[submodule "platform"]
+	path = platform
+	url = https://github.com/VInz65-bit/Platform.git
+[submodule "service/FileShare-Service-File"]
+	path = service/FileShare-Service-File
+	url = https://github.com/VInz65-bit/FileShare-Service-File.git
+[submodule "service/FileShare-Service-User"]
+	path = service/FileShare-Service-User
+	url = https://github.com/VInz65-bit/FileShare-Service-User.git
+[submodule "FileShare-Frontend-App"]
+	path = FileShare-Frontend-App
+	url = https://github.com/VInz65-bit/FileShare-Frontend-App.git
